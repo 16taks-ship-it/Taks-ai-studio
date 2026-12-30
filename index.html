@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Taks AI Studio</title>
+</head>
+<body style="background:black;color:white;text-align:center;font-family:Arial;padding:20px;">
+<h1>TAKS AI STUDIO</h1>
+<p>One prompt = Script + Voice + Video</p>
+
+<textarea id="prompt" rows="4" cols="40" placeholder="Type your video idea here..."></textarea>
+<br><br>
+<button onclick="makeVideo()" style="background:#00ff88;color:black;padding:15px 30px;font-size:18px;border:none;border-radius:10px;">MAKE VIDEO</button>
+
+<p id="status"></p>
+
+<script>
+function makeVideo(){
+  let p = document.getElementById("prompt").value;
+  if(!p){ alert("Type your video idea first"); return; }
+  document.getElementById("status").innerText = "Making your video for: " + p + " ... OpenAI + ElevenLabs + Replicate working together...";
+}
+</script>
+</body>
+</html>
